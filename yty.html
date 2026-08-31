@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بنات عرب حلوات</title>
+    <style>
+        /* إعادة تعيين الهوامش والمسافات */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Tahoma', 'Arial', sans-serif;
+            /* الخلفية الأساسية - سيتم استبدالها بالصور */
+            background-color: #1a0a0a;
+            /* صورة احتياطية في حال فشل تحميل الخلفيات */
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="0,0 100,0 50,100" fill="%23ff1493" opacity="0.3"/></svg>');
+            background-size: cover;
+            background-position: center;
+            animation: backgroundFade 8s infinite alternate;
+            position: relative;
+        }
+
+        /* تعريف حركة تغيير الخلفيات بين الصورتين */
+        @keyframes backgroundFade {
+            0% {
+                background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg23PgOIaUOtfzolXiAcH1cNhLDulU1PcrZHgiqh8WHvTrJOKj7C3wcg91Ka7RmS8nDw2KYhh3-9zhuom_FamNAYb6NcRauc1evzrjYlTrAc3Bs6vFm0p0v8c2Fry5UuJKKdN2te6mUwuC0FzvYPN1zzLk2AbOGCrtcvURlyG2hzN-HyO-mFnHnnq6tWofB/s1308/1000290823.jpg');
+                background-size: cover;
+                background-position: center;
+            }
+            50% {
+                background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMDKJ5OL2uvZZN895ezNumICuFYndC25hNl9JWmpelkrfD3Owh26hlOgNUc6Dji4-CTnG5vnrDbC4HrhT1n65th78g7Z7uWZxx8Tpl7AmimcljRbUqOSHWurte22Gw85qFVT41IZLc1Z0D-YfLQVr_BTfRriGOc219kzr5F1A7OSiMbclQXKcZg65WDBrp/s1148/1000290824.jpg');
+                background-size: cover;
+                background-position: center;
+            }
+            100% {
+                background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg23PgOIaUOtfzolXiAcH1cNhLDulU1PcrZHgiqh8WHvTrJOKj7C3wcg91Ka7RmS8nDw2KYhh3-9zhuom_FamNAYb6NcRauc1evzrjYlTrAc3Bs6vFm0p0v8c2Fry5UuJKKdN2te6mUwuC0FzvYPN1zzLk2AbOGCrtcvURlyG2hzN-HyO-mFnHnnq6tWofB/s1308/1000290823.jpg');
+                background-size: cover;
+                background-position: center;
+            }
+        }
+
+        /* طبقة شفافة لتظليل الخلفية وإبراز النص */
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.25); /* ظل خفيف للوضوح */
+            z-index: 1;
+            pointer-events: none; /* تسمح بالنقر من خلالها */
+        }
+
+        /* الحاوية الأساسية - ستكون فوق الخلفية وتستقبل النقرات */
+        .main-container {
+            position: relative;
+            z-index: 2;
+            width: 90%;
+            max-width: 700px;
+            min-height: 450px;
+            background: rgba(20, 10, 15, 0.6);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border-radius: 60px 20px 60px 20px;
+            border: 2px solid rgba(255, 200, 220, 0.5);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.8), 0 0 40px rgba(255, 20, 147, 0.3);
+            padding: 40px 25px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: transform 0.2s ease;
+            cursor: pointer; /* تغيير شكل المؤشر لإيضاح أن المكان قابل للنقر */
+        }
+
+        /* عند التمرير على الحاوية، لا شيء مميز سوى تأثير بسيط */
+        .main-container:hover {
+            transform: scale(1.01);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.9), 0 0 60px rgba(255, 20, 147, 0.5);
+        }
+
+        /* النص المبهرج */
+        .main-title {
+            font-size: 3.8rem;
+            font-weight: 900;
+            color: #fff5f0;
+            text-shadow: 
+                0 0 20px #ff1493,
+                0 0 40px #ff1493,
+                0 0 80px #ff1493,
+                0 4px 8px rgba(0,0,0,0.8);
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+            font-family: 'Arial Black', 'Tahoma', sans-serif;
+            background: linear-gradient(45deg, #ffb6c1, #ff69b4, #ff1493);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 0 30px rgba(255, 20, 147, 0.7);
+            line-height: 1.2;
+        }
+
+        .sub-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #ffe4e1;
+            text-shadow: 0 0 30px #ff1493, 0 4px 8px rgba(0,0,0,0.7);
+            margin-bottom: 25px;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 8px 25px;
+            border-radius: 50px;
+            display: inline-block;
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .cta-text {
+            font-size: 1.9rem;
+            font-weight: bold;
+            color: #ffdab9;
+            background: rgba(255, 20, 147, 0.2);
+            padding: 15px 30px;
+            border-radius: 60px;
+            border: 2px solid #ff69b4;
+            box-shadow: 0 0 35px rgba(255, 20, 147, 0.6);
+            backdrop-filter: blur(5px);
+            margin-bottom: 15px;
+            transition: all 0.3s;
+            text-shadow: 0 0 20px #ff69b4;
+            letter-spacing: 1px;
+        }
+
+        .cta-text span {
+            display: inline-block;
+            animation: pulse 1.5s infinite alternate;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); text-shadow: 0 0 10px #ff69b4; }
+            100% { transform: scale(1.03); text-shadow: 0 0 40px #ff1493, 0 0 80px #ff1493; }
+        }
+
+        .small-note {
+            font-size: 1rem;
+            color: rgba(255, 220, 220, 0.5);
+            margin-top: 25px;
+            font-weight: 300;
+            letter-spacing: 1px;
+            background: rgba(0,0,0,0.3);
+            padding: 5px 15px;
+            border-radius: 30px;
+            backdrop-filter: blur(2px);
+        }
+
+        /* تأثيرات زخرفية إضافية */
+        .glow-border {
+            position: absolute;
+            top: -3px;
+            left: -3px;
+            right: -3px;
+            bottom: -3px;
+            border-radius: 62px 22px 62px 22px;
+            background: linear-gradient(45deg, #ff1493, #ff69b4, #ffb6c1, #ff69b4, #ff1493);
+            background-size: 400% 400%;
+            z-index: -1;
+            animation: borderGlow 4s ease infinite;
+            opacity: 0.7;
+            filter: blur(4px);
+        }
+
+        @keyframes borderGlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* جعل جميع العناصر غير قابلة للتحديد */
+        .main-container, .main-container * {
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        /* روابط التصفح */
+        .link-hint {
+            font-size: 0.9rem;
+            color: rgba(255, 200, 200, 0.3);
+            margin-top: 10px;
+            font-style: italic;
+            letter-spacing: 2px;
+        }
+
+        /* تنسيق الجوال */
+        @media (max-width: 600px) {
+            .main-title {
+                font-size: 2.6rem;
+            }
+            .sub-title {
+                font-size: 1.3rem;
+            }
+            .cta-text {
+                font-size: 1.4rem;
+                padding: 12px 20px;
+            }
+            .main-container {
+                padding: 30px 15px;
+                min-height: 350px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- طبقة التظليل -->
+    <div class="overlay"></div>
+
+    <!-- الحاوية الرئيسية: عند النقر عليها، ينتقل المستخدم إلى الرابط المطلوب -->
+    <div class="main-container" onclick="window.location.href='https://enjoyvideo.top/lp/00004PN9';">
+        <!-- إطار مضيء خلفي -->
+        <div class="glow-border"></div>
+
+        <!-- المحتوى المبهرج -->
+        <div class="main-title">
+            بنات عرب حلوات
+        </div>
+        <div class="sub-title">
+            ✨ جمال الأنوثة العربية ✨
+        </div>
+        <div class="cta-text">
+            <span>🔥 تـعـرف عـلـيـهـن الـآن 🔥</span>
+        </div>
+        <div style="font-size:1.2rem; color:#ffb6c1; background:rgba(0,0,0,0.3); padding:5px 20px; border-radius:30px; backdrop-filter:blur(2px); margin-top:5px;">
+            ❤️ ادخل ودلع روحك ❤️
+        </div>
+        <div class="small-note">
+            أكثر من 1000 فتاة عربية تنتظرك
+        </div>
+        <div class="link-hint">
+            • انقر في أي مكان للانطلاق •
+        </div>
+    </div>
+
+    <!-- نصيحة إضافية: إشارة غير مرئية للمستخدم بأن الصفحة تفاعلية -->
+    <div style="position:fixed; bottom:10px; right:10px; color:rgba(255,255,255,0.1); font-size:10px; z-index:10; pointer-events:none;">
+        enjoyvideo
+    </div>
+</body>
+</html>
