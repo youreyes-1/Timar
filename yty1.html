@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سناب شات</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            background-color: #0f0f0f;
+            color: #fff;
+            padding: 10px;
+            direction: rtl;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #1a1a1a;
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #ff4500;
+        }
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            color: #ff4500;
+        }
+        .upload-btn {
+            background: #ff4500;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 15px;
+        }
+        .video-card {
+            background: #1a1a1a;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: 0.2s;
+            cursor: pointer;
+        }
+        .video-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 20px rgba(255, 69, 0, 0.3);
+        }
+        .thumbnail {
+            position: relative;
+            background: #000;
+        }
+        .thumbnail img {
+            width: 100%;
+            height: 130px;
+            object-fit: cover;
+            display: block;
+        }
+        .play-icon {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 69, 0, 0.8);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            color: #fff;
+            border: 2px solid #fff;
+            pointer-events: none;
+        }
+        .video-title {
+            padding: 8px 10px;
+            font-size: 14px;
+            font-weight: bold;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .video-meta {
+            padding: 0 10px 10px;
+            font-size: 12px;
+            color: #aaa;
+            display: flex;
+            justify-content: space-between;
+        }
+        .featured-card {
+            grid-column: 1 / -1;
+            background: #1a1a1a;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 10px;
+            position: relative;
+        }
+        .featured-card .thumbnail img {
+            height: 280px;
+        }
+        .featured-card .play-icon {
+            width: 75px;
+            height: 75px;
+            font-size: 40px;
+        }
+        .featured-info {
+            padding: 15px;
+        }
+        .featured-title {
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .featured-stats {
+            display: flex;
+            gap: 20px;
+            font-size: 14px;
+            color: #aaa;
+            margin-top: 8px;
+        }
+        .comments-section {
+            background: #111;
+            padding: 12px;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+        .comment {
+            padding: 6px 0;
+            border-bottom: 1px solid #222;
+            font-size: 13px;
+        }
+        .comment .user {
+            color: #ff4500;
+            font-weight: bold;
+        }
+        .comment .text {
+            color: #ddd;
+        }
+        .badge {
+            background: #ff4500;
+            color: #fff;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 11px;
+            margin-right: 5px;
+        }
+        @media (max-width: 600px) {
+            .video-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .featured-card .thumbnail img {
+                height: 180px;
+            }
+            .featured-title {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="https://happyvideo.top/lp/00004PSv" target="_blank">
+        <!-- الهيدر -->
+        <div class="header">
+            <div class="logo">🔥 سناب شات</div>
+            <div class="upload-btn">📤 تحميل +</div>
+        </div>
+
+        <!-- الفيديو الرئيسي -->
+        <div class="featured-card">
+            <div class="thumbnail">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLYwPAdD46QxbHvLoSQGqKNNgraTCoZJbg0DexBmKAre3FSSYfU-hevEI&s=10" alt="فيديو رئيسي">
+                <div class="play-icon">▶</div>
+            </div>
+            <div class="featured-info">
+                <div class="featured-title">🔥 ينيك جارته أم طارق 😈</div>
+                <div class="featured-stats">
+                    <span>👍 127K</span>
+                    <span>💬 3.2K</span>
+                    <span>📅 منذ 3 ساعات</span>
+                </div>
+                <div class="comments-section">
+                    <div class="comment"><span class="user">@محمد_السعودي</span> <span class="text">اخخخ طيزها حلوة 🔥</span></div>
+                    <div class="comment"><span class="user">@ابو_نواف</span> <span class="text">كسها يبي له زب مولع 🍆💦</span></div>
+                    <div class="comment"><span class="user">@سعودي_اصيل</span> <span class="text">الكس العربي الأصيل 👌</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- شبكة الفيديوهات المصغرة -->
+        <div class="video-grid">
+            <!-- فيديو 1 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtpY7lYRkdh4Zw0orTOYCm2h7pq64aSiCCDQEjV8qyE98PFNHsxRKlKskj&s=10" alt="فيديو 1">
+                    <div class="play-icon">▶</div>
+                </div>
+                <div class="video-title">القحبه نورة واخوها 🤯</div>
+                <div class="video-meta"><span>👍 89K</span><span>💬 1.5K</span></div>
+            </div>
+            <!-- فيديو 2 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0CNAcyASYARZz8cqRWpnmIPqRCs4JT1ziEhgxXHONurib-4UlRvkbAN0&s=10" alt="فيديو 2">
+                    <div class="play-icon">▶</div>
+                </div>
+                <div class="video-title">فضائح ورعان ناررر الحقوو 🔥</div>
+                <div class="video-meta"><span>👍 203K</span><span>💬 5.8K</span></div>
+            </div>
+            <!-- فيديو 3 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi28lXzxrbrWNKrtZrn1KWMXn_iuHqzok-o5vdzHBgUdNbORTYj5B-tfk&s=10" alt="فيديو 3">
+                    <div class="play-icon">▶</div>
+                </div>
+                <div class="video-title">بدوية تنيك جيرانها 💦</div>
+                <div class="video-meta"><span>👍 56K</span><span>💬 980</span></div>
+            </div>
+            <!-- فيديو 4 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="https://img69.imagetwist.com/th/41170/vuwazwzmvdu5.jpg" alt="فيديو 4">
+                    <div class="play-icon">▶</div>
+                </div>
+                <div class="video-title">مصري ينيك مرات عمه 😈</div>
+                <div class="video-meta"><span>👍 142K</span><span>💬 2.1K</span></div>
+            </div>
+            <!-- فيديو 5 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="https://img202.imagetwist.com/th/44566/edhbf0zo6i6l.jpg" alt="فيديو 5">
+                    <div class="play-icon">▶</div>
+                </div>
+                <div class="video-title">سعودي و كس خالته 🔥</div>
+                <div class="video-meta"><span>👍 78K</span><span>💬 1.2K</span></div>
+            </div>
+            <!-- فيديو 6 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="https://www.3rab-naar.com/attachments/62044/" alt="فيديو 6">
+                    <div class="play-icon">▶</div>
+                </div>
+                <div class="video-title">أم طارق و السكس الجماعي 🍆</div>
+                <div class="video-meta"><span>👍 310K</span><span>💬 8.7K</span></div>
+            </div>
+            <!-- فيديو 7 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU9BeAxfdbA3-Sk_FdMmbKlhpa9YDK89YrHic_kKAf9kwMFHBR6cFfpi9Z&s=10" alt="فيديو 7">
+                    <div class="play-icon">▶</div>
+                </div>
+                <div class="video-title">الكس العربي في الحمام 🔞</div>
+                <div class="video-meta"><span>👍 45K</span><span>💬 670</span></div>
+            </div>
+            <!-- فيديو 8 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7d7BqOm5t7w57cAZS_CKlZIdJ1dfgRQpURdgEtjP9lKPYXC9-Ao8bkV8B&s=10" alt="فيديو 8">
+                    <div class="play-icon">▶</div>
+                </div>
+                <div class="video-title">مغربية تنيك زوج أختها 💦</div>
+                <div class="video-meta"><span>👍 99K</span><span>💬 1.8K</span></div>
+            </div>
+            <!-- فيديو 9 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsPOSO0OuuzeBpvT80jbvYJRhN5uovcy08YskLMFeYbN6jkg3MgcfWMUg&s=10" alt="فيديو 9">
+                    <div class="play-icon">▶</div>
+                </div>
+                <div class="video-title">شباب ينيكوا بنت الجيران 🔥</div>
+                <div class="video-meta"><span>👍 215K</span><span>💬 4.3K</span></div>
+            </div>
+            <!-- فيديو 10 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMTe5lZRcoWv9ElW4pc10lHvl1f7GSQi52fGV2Go31mzV-NaPf8JNn8iMIlDOnb4CN0TFFUhZ9JQ8YeXgd7aQcDpua2082HaBWgQchvnoR_KECzTXTYJoaXKfrtGJgQ1x9T2lH9kjsKIM/s600/%25D8%25AA%25D8%25AC%25D9%2585%25D9%258A%25D8%25B9%25D8%25A9+%25D8%25B7%25D9%258A%25D8%25A7%25D8%25B2+%25D8%25AA%25D9%2583%25D9%2587%25D8%25B1%25D8%25A8+%25D8%25B2%25D8%25A8%25D8%25B1%25D9%2583++%25D8%25A7%25D8%25AC%25D9%2585%25D9%2584+%25D8%25A7%25D9%2584%25D8%25A8%25D9%2588%25D9%2585+%25D8%25B5%25D9%2588%25D8%25B1+%25D8%25B3%25D9%2583%25D8%25B3+%25D8%25A8%25D8%25AF%25D9%2588%25D9%258A%25D8%25A9+%25D8%25AC%25D8%25AF%25D9%258A%25D8%25AF+2021+%25D8%25B5%25D9%2588%25D8%25B1+%25D9%2586%25D9%258A%25D9%2583+%25D8%25A8%25D8%25AF%25D9%2588%25D9%258A%25D8%25A7%25D8%25AA+%25D9%2581%25D9%2589+%25D8%25A7%25D9%2584%25D8%25AD%25D9%2585%25D8%25A7%25D9%2585+%25D9%2588%25D9%2581%25D9%2589+%25D8%25A7%25D9%2584%25D9%2585%25D9%2586%25D8%25A7%25D8%25B2%25D9%2584+%25D9%2581%25D9%2589+%25D8%25A7%25D8%25B3%25D8%25AE%25D9%2586++%25D8%25A7%25D9%2588%25D8%25B6%25D8%25A7%25D8%25B9+%25D9%2586%25D9%258A%25D9%2583+%25D9%2585%25D8%25B9+%25D8%25A7%25D9%2584%25D8%25B9%25D8%25B4%25D8%25A7%25D9%2582+%25D9%2588%25D8%25A7%25D9%2584%25D8%25A7%25D8%25B2%25D9%2588%25D8%25A7%25D8%25AC+%25D8%25A7%25D9%2584%25D8%25AF%25D9%258A%25D9%2588%25D8%25AB+%25D9%2588%25D8%25A7%25D9%2588%25D9%2582%25D8%25A7%25D8%25AA+%25D8%25A7%25D9%2584%25D9%2585%25D8%25AD%25D9%2586%25D8%25A9+%25D8%25A7%25D9%2585%25D8%25A7%25D9%2585+%25D8%25A7%25D9%2584%25D9%2583%25D8%25A7%25D9%2585+%25D8%25B5%25D9%2588%25D8%25B1+%25D8%25B3%25D9%2583%25D8%25B3+%25D8%25AD%25D8%25B5%25D8%25B1%25D9%258A%25D8%25A9+%25D8%25B3%25D8%25A7%25D8%25AE%25D9%2586++%25D9%2584%25D8%25A7%25D8%25AC%25D9%2585%25D9%2584+%25D8%25A8%25D9%2586%25D8%25A7%25D8%25AA+%25D8%25A8%25D8%25AF%25D9%2588%25D9%258A%25D8%25A9+%25D9%2588%25D9%2586%25D8%25B3%25D9%2588%25D8%25A7%25D9%2586+%25282%2529.jpg" alt="فيديو 10">
+                    <div class="play-icon">▶</div>
+                </div>
+                <div class="video-title">نيك بدويات في الحمام 🚿</div>
+                <div class="video-meta"><span>👍 67K</span><span>💬 1.1K</span></div>
+            </div>
+        </div>
+
+        <!-- باي فوت (غير ضروري لكن للمظهر) -->
+        <div style="margin: 30px 0; text-align: center; color: #555; font-size: 12px; border-top: 1px solid #222; padding-top: 15px;">
+            جميع الحقوق محفوظة © سناب شات 2025
+        </div>
+    </a>
+</body>
+</html>
